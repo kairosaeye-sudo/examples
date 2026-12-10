@@ -718,6 +718,10 @@
       border: 1px solid var(--border);
       overflow: hidden;
     }
+    .founder-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .founder-caption { position: absolute; left: 16px; bottom: 16px; background: rgba(250,248,244,0.92); backdrop-filter: blur(6px); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+    .founder-caption strong { font-size: 15px; font-weight: 700; color: var(--text, #1a1814); }
+    .founder-caption span { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
     .about-visual-inner {
       position: absolute;
       inset: 0;
@@ -1159,12 +1163,8 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-visual">
-          <div class="about-visual-inner">
-            <div class="about-visual-ring r1"></div>
-            <div class="about-visual-ring r2"></div>
-            <div class="about-visual-ring r3"></div>
-            <div class="about-visual-center">KAI</div>
-          </div>
+          <img src="john-glenn.jpg" alt="John Glenn, founder of Kairos" class="founder-photo" width="900" height="900" loading="lazy">
+          <div class="founder-caption"><strong>John Glenn</strong><span>Founder, Kairos</span></div>
         </div>
         <div class="about-text">
           <div class="section-label"><span class="line"></span> The Founder</div>
