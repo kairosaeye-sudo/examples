@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kairos — Digital Solutions for Startups and Small Businesses</title>
+  <title>Kairos — Digital Solution Studio</title>
+  <meta name="description" content="Kairos is a digital solution studio. We solve hard problems with AI and hand back tools anyone can use.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -402,6 +403,8 @@
       margin-bottom: 20px;
       transition: all 0.3s;
     }
+    .service-icon svg { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.3s; }
+    .service-card:hover .service-icon svg { stroke: #fff; }
     .service-card:hover .service-icon {
       background: var(--gradient);
       transform: scale(1.05);
@@ -974,12 +977,10 @@
         <span class="logo-text">Kairos</span>
       </a>
       <div class="nav-links">
-        <a href="#services">Services</a>
-        <a href="#products">Products</a>
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#values">Values</a>
-        <a href="#contact" class="btn-nav">Get in Touch</a>
+        <a href="#services">What We Do</a>
+        <a href="#values">What We Believe</a>
+        <a href="#about">The Studio</a>
+        <a href="#contact" class="btn-nav">Bring Us a Problem</a>
       </div>
       <button class="mobile-menu-btn" id="menuBtn" aria-label="Open menu">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -993,12 +994,10 @@
   <!-- Mobile Nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="mobile-nav-close" id="menuClose" aria-label="Close menu">×</button>
-    <a href="#services" onclick="closeMobileNav()">Services</a>
-    <a href="#products" onclick="closeMobileNav()">Products</a>
-    <a href="#work" onclick="closeMobileNav()">Work</a>
-    <a href="#about" onclick="closeMobileNav()">About</a>
-    <a href="#values" onclick="closeMobileNav()">Values</a>
-    <a href="#contact" class="btn-primary" onclick="closeMobileNav()">Get in Touch</a>
+    <a href="#services" onclick="closeMobileNav()">What We Do</a>
+    <a href="#values" onclick="closeMobileNav()">What We Believe</a>
+    <a href="#about" onclick="closeMobileNav()">The Studio</a>
+    <a href="#contact" class="btn-primary" onclick="closeMobileNav()">Bring Us a Problem</a>
   </div>
 
   <!-- Hero -->
@@ -1012,21 +1011,18 @@
       <div class="hero-content">
         <div class="hero-eyebrow">
           <span class="line"></span>
-          Digital Solutions Studio
+          Digital Solution Studio
         </div>
-        <h1>We build <span class="gradient-text">digital<br>solutions</span> that elevate.</h1>
+        <h1>The future shouldn't be <span class="gradient-text">reserved<br>for the few.</span></h1>
         <p class="hero-sub">
-          From concept to launch, Kairos crafts the websites, platforms, and digital experiences that help startups and small businesses stand out and scale.
+          Kairos is a digital solution studio. We take the problems that slow people down, apply the power of AI, and hand back tools anyone can use. No research lab, no enterprise budget, no permission required.
         </p>
         <div class="hero-actions">
-          <a href="#work" class="btn-primary">
-            See Our Work
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
+          <a href="#contact" class="btn-primary">
+            Bring Us a Problem
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
-          <a href="#contact" class="btn-secondary">Start a Project</a>
+          <a href="#values" class="btn-secondary">How We Think</a>
         </div>
       </div>
     </div>
@@ -1040,20 +1036,7 @@
   <div class="marquee-section">
     <div class="marquee-track">
       <div class="marquee-item">
-        <span>Web Design</span><span class="dot"></span>
-        <span>Digital Products</span><span class="dot"></span>
-        <span>Brand Systems</span><span class="dot"></span>
-        <span>UX/UI Design</span><span class="dot"></span>
-        <span>Development</span><span class="dot"></span>
-        <span>Startup Solutions</span><span class="dot"></span>
-        <span>Small Business</span><span class="dot"></span>
-        <span>Web Design</span><span class="dot"></span>
-        <span>Digital Products</span><span class="dot"></span>
-        <span>Brand Systems</span><span class="dot"></span>
-        <span>UX/UI Design</span><span class="dot"></span>
-        <span>Development</span><span class="dot"></span>
-        <span>Startup Solutions</span><span class="dot"></span>
-        <span>Small Business</span><span class="dot"></span>
+        <span>Applied AI</span><span class="dot"></span><span>Intelligent Automation</span><span class="dot"></span><span>Custom Software</span><span class="dot"></span><span>Product Design</span><span class="dot"></span><span>Web Platforms</span><span class="dot"></span><span>Problem Solving</span><span class="dot"></span><span>Applied AI</span><span class="dot"></span><span>Intelligent Automation</span><span class="dot"></span><span>Custom Software</span><span class="dot"></span><span>Product Design</span><span class="dot"></span><span>Web Platforms</span><span class="dot"></span><span>Problem Solving</span><span class="dot"></span>
       </div>
     </div>
   </div>
@@ -1062,231 +1045,110 @@
   <section id="services">
     <div class="container">
       <div class="section-label"><span class="line"></span> What We Do</div>
-      <h2 class="section-title">Everything you need to<br>compete online.</h2>
-      <p class="section-sub">We don't just make things look good — we build digital solutions that work. From first pixel to final launch.</p>
+      <h2 class="section-title">We don't sell technology.<br>We solve problems with it.</h2>
+      <p class="section-sub">Every engagement starts with one question: what would be true if this problem were gone? Then we work backward, using whatever it takes.</p>
       <div class="services-grid">
         <div class="service-card">
           <div class="service-number">01</div>
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" ry="3"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           </div>
-          <h3>Web Design &amp; Build</h3>
-          <p>Custom websites and landing pages designed to convert. Modern, fast, and built to reflect your brand — not a template.</p>
-          <a href="#" class="service-link">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:2px;">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
+          <h3>Problem Discovery</h3>
+          <p>Most projects fail before the first line of code, because they solve the wrong problem. We start by finding the real one.</p>
         </div>
         <div class="service-card">
           <div class="service-number">02</div>
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><line x1="4" y1="4" x2="4" y2="20"/><line x1="20" y1="4" x2="20" y2="20"/></svg>
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
           </div>
-          <h3>Digital Products</h3>
-          <p>Web apps, dashboards, and tools your customers and team will actually enjoy using. Clean UX from the ground up.</p>
-          <a href="#" class="service-link">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:2px;">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
+          <h3>Applied AI</h3>
+          <p>Models that read, write, sort, predict and answer, wired into the work you already do. Intelligence where it earns its keep, not where it makes a demo.</p>
         </div>
         <div class="service-card">
           <div class="service-number">03</div>
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20 10 10 0 0 1 0-20z"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           </div>
-          <h3>The Glow Up</h3>
-          <p>Got a site that's falling flat? We give it a full redesign and rebuild — modern, sleek, and ready to grow with your business.</p>
-          <a href="#" class="service-link">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:2px;">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
+          <h3>Intelligent Automation</h3>
+          <p>The hours your team loses to copying, chasing and checking, handed to systems that never get tired, so people can do the work only people can do.</p>
         </div>
         <div class="service-card">
           <div class="service-number">04</div>
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
           </div>
-          <h3>UX &amp; Strategy</h3>
-          <p>Research, wireframes, user flows, and testing. We figure out what your users need before we build anything.</p>
-          <a href="#" class="service-link">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:2px;">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
+          <h3>Custom Software</h3>
+          <p>When nothing off the shelf fits, we build what does. Small, sharp tools shaped around how you actually work.</p>
         </div>
         <div class="service-card">
           <div class="service-number">05</div>
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" ry="3"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
           </div>
-          <h3>Brand Identity</h3>
-          <p>Logos, visual systems, and brand guidelines that make you recognizable. Consistent across every screen and surface.</p>
-          <a href="#" class="service-link">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:2px;">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
+          <h3>Web Platforms</h3>
+          <p>Fast, honest, accessible web experiences that make the first impression and keep working long after launch.</p>
         </div>
         <div class="service-card">
           <div class="service-number">06</div>
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
           </div>
-          <h3>Launch &amp; Growth</h3>
-          <p>Optimization, analytics, and iteration after launch. We help you measure what works and keep improving.</p>
-          <a href="#" class="service-link">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:2px;">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
+          <h3>Product &amp; Experience Design</h3>
+          <p>Power nobody can use is no power at all. We design until the complex feels obvious.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Products -->
-  <section id="products" class="products-section">
+  <!-- Beliefs -->
+  <section id="values">
     <div class="container">
-      <div class="section-label"><span class="line"></span> Our Products</div>
-      <h2 class="section-title">Software we build<br>and run ourselves.</h2>
-      <p class="section-sub">Beyond client work, Kairos builds its own products. Same craft, built for everyone.</p>
-      <div class="products-grid">
-        <div class="product-card">
-          <div class="product-head">
-            <div class="product-mark">
-              <svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/><path d="M3 7l9 5 9-5"/><line x1="12" y1="12" x2="12" y2="22"/></svg>
-            </div>
-            <div>
-              <div class="product-name">Forge</div>
-              <div class="product-kind">Research Vault</div>
-            </div>
-          </div>
-          <p class="product-desc">A personal research vault that captures anything from anywhere — notes, pages, and Claude conversations. Built for people who think in fragments and need them to add up.</p>
-          <ul class="product-features">
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Capture from anywhere — REST API, browser bookmarklet, or the Claude Desktop MCP server</li>
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Save any page in one click, including Claude share links</li>
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Tag and search across everything you save</li>
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Duplicate protection — the same URL never saves twice</li>
-          </ul>
-          <div class="product-actions">
-            <a href="https://forge-murex-eight.vercel.app" target="_blank" rel="noopener" class="product-cta">
-              Open Forge
-              <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <span class="product-status"><span class="pip"></span> Live</span>
+      <div class="section-label"><span class="line"></span> What We Believe</div>
+      <h2 class="section-title">Ideas worth<br>building on.</h2>
+      <p class="section-sub">The most powerful technology in a generation is arriving. Who gets to use it is still being decided. This is where we stand.</p>
+      <div class="values-list">
+        <div class="value-item">
+          <div class="value-number">01</div>
+          <div class="value-content">
+            <h4>Intelligence should be a utility, not a luxury.</h4>
+            <p>A century ago, electricity belonged to factories and mansions. Then it belonged to everyone. AI is on the same road, and we intend to pave it.</p>
           </div>
         </div>
-        <div class="product-card">
-          <div class="product-head">
-            <div class="product-mark">
-              <svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 20V10"/><path d="M12 20V4"/><path d="M18 20v-7"/></svg>
-            </div>
-            <div>
-              <div class="product-name">Vantage</div>
-              <div class="product-kind">Website Intelligence</div>
-            </div>
-          </div>
-          <p class="product-desc">See how your website ranks against your competitors. Vantage scores your site across seven measured categories, compares it to your whole field, and tells you exactly what to fix next.</p>
-          <ul class="product-features">
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Free score across 7 categories — performance, mobile, search, trust, content, AI visibility, conversion</li>
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Side-by-side against your field, any industry and location</li>
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Glow up: we rebuild the page and verify the score gain</li>
-            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Weekly monitoring with alerts when a competitor overtakes you</li>
-          </ul>
-          <div class="product-actions">
-            <a href="https://vantage-kappa-orcin.vercel.app" target="_blank" rel="noopener" class="product-cta">
-              Check Your Site Free
-              <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <span class="product-status"><span class="pip"></span> Live</span>
+        <div class="value-item">
+          <div class="value-number">02</div>
+          <div class="value-content">
+            <h4>Every hard problem is a question no one has asked well yet.</h4>
+            <p>We spend more time on the question than most teams spend on the answer. Ask it right, and the solution usually becomes obvious.</p>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Work -->
-  <section id="work" class="work-section">
-    <div class="container">
-      <div class="section-label"><span class="line"></span> Live Work</div>
-      <h2 class="section-title">Projects we're<br>proud of.</h2>
-      <p class="section-sub">Everything on this page is live right now — built, shipped, and open to the public. Click through and try it yourself.</p>
-      <div class="work-grid">
-        <a class="work-card" href="https://forge-murex-eight.vercel.app" target="_blank" rel="noopener">
-          <div class="work-image">
-            <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=600&h=440&fit=crop&q=80" alt="Forge research vault" loading="lazy">
-            <span class="work-tag">Live App</span>
+        <div class="value-item">
+          <div class="value-number">03</div>
+          <div class="value-content">
+            <h4>AI is not the product. Your outcome is.</h4>
+            <p>Nobody wants a model. They want the invoice paid, the customer answered, the evening back. We measure success in what changes for you.</p>
           </div>
-          <div class="work-body">
-            <div class="work-category">Productivity</div>
-            <h3>Forge</h3>
-            <p>A personal research vault that captures anything from anywhere — REST API, browser bookmarklet, and a Claude Desktop MCP server. Push a note in and it lands in your vault, deduped and searchable.</p>
-            <div class="work-meta">
-              <span>forge-murex-eight.vercel.app</span>
-            </div>
-            <div class="work-arrow">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="5" y1="12" x2="19" y2="12"/>
-                <polyline points="12 5 19 12 12 19"/>
-              </svg>
-            </div>
+        </div>
+        <div class="value-item">
+          <div class="value-number">04</div>
+          <div class="value-content">
+            <h4>Don't automate the mess. Redesign it.</h4>
+            <p>Putting AI on a broken process just breaks it faster. We rethink the work first, then let the machines carry it.</p>
           </div>
-        </a>
-        <a class="work-card" href="https://vantage-kappa-orcin.vercel.app" target="_blank" rel="noopener">
-          <div class="work-image">
-            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=440&fit=crop&q=80" alt="Vantage competitor scoring dashboard" loading="lazy">
-            <span class="work-tag">Live SaaS</span>
+        </div>
+        <div class="value-item">
+          <div class="value-number">05</div>
+          <div class="value-content">
+            <h4>The best tools disappear.</h4>
+            <p>When technology is done right, you stop noticing it. You just notice that things got easier.</p>
           </div>
-          <div class="work-body">
-            <div class="work-category">Website Intelligence</div>
-            <h3>Vantage</h3>
-            <p>Scores a business website against its entire competitive field — seven measured categories, side-by-side comparison, ranked fixes, a verified glow-up rebuild, and weekly monitoring that alerts you when a competitor moves ahead.</p>
-            <div class="work-meta">
-              <span>vantage-kappa-orcin.vercel.app</span>
-            </div>
-            <div class="work-arrow">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="5" y1="12" x2="19" y2="12"/>
-                <polyline points="12 5 19 12 12 19"/>
-              </svg>
-            </div>
+        </div>
+        <div class="value-item">
+          <div class="value-number">06</div>
+          <div class="value-content">
+            <h4>A small team with the right tools can outrun an empire.</h4>
+            <p>The advantage used to belong to whoever had the most people. Now it belongs to whoever asks the best questions. That changes who gets to win.</p>
           </div>
-        </a>
-        <a class="work-card" href="https://kairos-examples.vercel.app/glowup/" target="_blank" rel="noopener">
-          <div class="work-image">
-            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=440&fit=crop&q=80" alt="Website glow up demos" loading="lazy">
-            <span class="work-tag">Concept Work</span>
-          </div>
-          <div class="work-body">
-            <div class="work-category">Design Collection</div>
-            <h3>The Glow Up — Demo Builds</h3>
-            <p>Five before-and-after website rebuilds showing our range: SaaS, hospitality, portfolio, e-commerce, and pre-launch. Clearly labeled concept work, not client engagements.</p>
-            <div class="work-meta">
-              <span>kairos-examples.vercel.app/glowup</span>
-            </div>
-            <div class="work-arrow">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="5" y1="12" x2="19" y2="12"/>
-                <polyline points="12 5 19 12 12 19"/>
-              </svg>
-            </div>
-          </div>
-        </a>
+        </div>
       </div>
     </div>
   </section>
@@ -1304,70 +1166,24 @@
           </div>
         </div>
         <div class="about-text">
-          <div class="section-label"><span class="line"></span> About Kairos</div>
-          <h2 class="section-title">A small team with<br>big ambitions.</h2>
-          <div class="section-sub">We build things — websites, products, brands. The full stack of digital solutions, designed and developed with care.</div>
-          <p>Founded with a simple belief: every startup and small business deserves a digital presence that's as ambitious as they are. No bloated agencies. No templated thinking. Just focused, thoughtful work.</p>
-          <p>We call it the glow up because that's what we do — take something good and make it unmistakable.</p>
+          <div class="section-label"><span class="line"></span> The Studio</div>
+          <h2 class="section-title">A studio for the<br>age of intelligence.</h2>
+          <div class="section-sub">Kairos is the ancient Greek word for the right moment. The moment when acting changes everything. That moment is now.</div>
+          <p>For most of history, the best tools went to whoever could afford them. AI is the first technology that can think alongside anyone who picks it up. We exist to make sure it does, for the shop owner, the solo founder, the nonprofit, the team of three.</p>
+          <p>We are not an agency that ships pages. We are a studio that ships answers.</p>
           <div class="stats-grid">
             <div class="stat-item">
-              <div class="stat-number">2</div>
-              <div class="stat-label">Live Products</div>
+              <div class="stat-number">Ask</div>
+              <div class="stat-label">The better question</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">10</div>
-              <div class="stat-label">Demo Builds</div>
+              <div class="stat-number">Build</div>
+              <div class="stat-label">The simplest thing that works</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">100%</div>
-              <div class="stat-label">Built In-House</div>
+              <div class="stat-number">Share</div>
+              <div class="stat-label">The power with you</div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Values -->
-  <section id="values">
-    <div class="container">
-      <div class="section-label"><span class="line"></span> How We Work</div>
-      <h2 class="section-title">Built on deliberate<br>principles.</h2>
-      <p class="section-sub">Every project starts with these. They're not just words on a page — they're how we make decisions when it gets hard.</p>
-      <div class="values-list">
-        <div class="value-item">
-          <div class="value-number">01</div>
-          <div class="value-content">
-            <h4>Design is not decoration</h4>
-            <p>We design for function first. Beautiful is a bonus. Every pixel should earn its place.</p>
-          </div>
-        </div>
-        <div class="value-item">
-          <div class="value-number">02</div>
-          <div class="value-content">
-            <h4>Build for the real user</h4>
-            <p>We don't design for awards. We design for the people who will actually use what we build.</p>
-          </div>
-        </div>
-        <div class="value-item">
-          <div class="value-number">03</div>
-          <div class="value-content">
-            <h4>Speed matters</h4>
-            <p>Slow sites lose customers. We build for performance from the first line of code.</p>
-          </div>
-        </div>
-        <div class="value-item">
-          <div class="value-number">04</div>
-          <div class="value-content">
-            <h4>Partnership, not order-taking</h4>
-            <p>We push back when we should. If something won't work, we'll tell you — and offer a better way.</p>
-          </div>
-        </div>
-        <div class="value-item">
-          <div class="value-number">05</div>
-          <div class="value-content">
-            <h4>Ship, then iterate</h4>
-            <p>Perfect is the enemy of done. We launch, measure, and improve. Growth is a loop, not a one-time event.</p>
           </div>
         </div>
       </div>
@@ -1378,16 +1194,13 @@
   <section id="contact" class="cta-section">
     <div class="container">
       <div class="cta-box">
-        <div class="section-label" style="justify-content:center;"><span class="line"></span> Let's Work Together</div>
-        <h2>Have a project in<br>mind? Let's build it.</h2>
-        <p>Tell us about your business, your vision, and what you need. We'll get back to you within 24 hours with a take on how we can help.</p>
+        <div class="section-label" style="justify-content:center;"><span class="line"></span> Start Here</div>
+        <h2>Bring us the problem.<br>We'll bring the intelligence.</h2>
+        <p>You don't need a spec, a budget line for "AI," or the right vocabulary. Tell us what's in your way. We'll come back within 24 hours with how we'd take it apart.</p>
         <div class="cta-actions">
           <a href="https://calendly.com/your-calendly-link" class="btn-primary" target="_blank">
-            Book a Call
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
+            Book a Conversation
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
           <a href="mailto:hello@kairos.ccc" class="btn-secondary">Email Us</a>
         </div>
@@ -1404,26 +1217,24 @@
             <img src="logo.png" alt="Kairos logo" class="logo-icon">
             <span class="logo-text">Kairos</span>
           </a>
-          <p>Building digital solutions for startups and small businesses. Design. Build. Launch. Glow up.</p>
+          <p>A digital solution studio bringing the power of AI to everyone. Ask better questions. Build simpler tools. Share the power.</p>
         </div>
         <div class="footer-col">
-          <h5>Products</h5>
-          <a href="#products">Forge</a>
-          <a href="#products">Vantage</a>
-          <a href="#services">The Glow Up</a>
-          <a href="#work">All Work</a>
+          <h5>Studio</h5>
+          <a href="#services">What We Do</a>
+          <a href="#values">What We Believe</a>
+          <a href="#about">The Studio</a>
         </div>
         <div class="footer-col">
           <h5>Company</h5>
           <a href="#about">About</a>
-          <a href="#work">Work</a>
           <a href="#">Careers</a>
           <a href="#contact">Contact</a>
         </div>
         <div class="footer-col">
           <h5>Connect</h5>
           <a href="mailto:hello@kairos.ccc">hello@kairos.ccc</a>
-          <a href="https://calendly.com/your-calendly-link" target="_blank">Book a Call</a>
+          <a href="https://calendly.com/your-calendly-link" target="_blank">Book a Conversation</a>
           <a href="#">Twitter / X</a>
           <a href="#">LinkedIn</a>
           <a href="#">Instagram</a>
@@ -1477,7 +1288,7 @@
       });
     }, { threshold: 0.1 });
 
-    document.querySelectorAll('.service-card, .product-card, .work-card, .value-item, .stat-item').forEach(el => {
+    document.querySelectorAll('.service-card, .value-item, .stat-item').forEach(el => {
       el.style.opacity = '0';
       el.style.transform = 'translateY(20px)';
       el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
