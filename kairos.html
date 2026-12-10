@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/svg+xml" href="kai-logo.svg?v=5">
   <link rel="apple-touch-icon" href="logo.png?v=2">
-  <title>Kairos — A Solo-Founder Digital Solution Studio</title>
-  <meta name="description" content="Kairos is a one-person digital solution studio. One founder, powered by AI, building focused tools that solve real problems.">
+  <title>Kairos — Built for One Street</title>
+  <meta name="description" content="Wall Street. Main Street. One Street. Kairos is a one-person AI studio building for the new mom and pop: one owner, powered by AI.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -782,6 +782,19 @@
     }
 
     /* Values */
+    .os-section { padding: 120px 0 40px; }
+    .os-pos { font-family: 'JetBrains Mono', monospace; font-size: 0.45em; font-weight: 500; color: var(--accent); letter-spacing: 0; vertical-align: middle; }
+    .os-def { font-size: 22px; line-height: 1.5; color: var(--text-muted); max-width: 760px; margin-top: 18px; }
+    .os-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 50px; }
+    .os-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; padding: 32px; }
+    .os-card-hi { background: #0c1420; border-color: #0c1420; }
+    .os-card.os-card-hi h3 { color: #faf8f4; }
+    .os-card.os-card-hi p { color: rgba(250,248,244,0.82); }
+    .os-card-hi .os-kicker { color: #f5c842; }
+    .os-kicker { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+    .os-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+    .os-card p { font-size: 15px; line-height: 1.6; color: var(--text-muted); }
+    @media (max-width: 768px) { .os-grid { grid-template-columns: 1fr; } .os-def { font-size: 18px; } .os-section { padding: 80px 0 20px; } }
     .values-list { display: flex; flex-direction: column; gap: 0; margin-top: 50px; }
     .value-item {
       display: flex;
@@ -984,6 +997,7 @@
         <span class="logo-text">Kairos</span>
       </a>
       <div class="nav-links">
+        <a href="#one-street">One Street</a>
         <a href="#services">What I Do</a>
         <a href="#values">What I Believe</a>
         <a href="#about">The Founder</a>
@@ -1001,6 +1015,7 @@
   <!-- Mobile Nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="mobile-nav-close" id="menuClose" aria-label="Close menu">×</button>
+    <a href="#one-street" onclick="closeMobileNav()">One Street</a>
     <a href="#services" onclick="closeMobileNav()">What I Do</a>
     <a href="#values" onclick="closeMobileNav()">What I Believe</a>
     <a href="#about" onclick="closeMobileNav()">The Founder</a>
@@ -1018,11 +1033,11 @@
       <div class="hero-content">
         <div class="hero-eyebrow">
           <span class="line"></span>
-          Solo-Founder Digital Studio
+          Welcome to One Street
         </div>
-        <h1>One founder.<br><span class="gradient-text">The leverage<br>of a hundred.</span></h1>
+        <h1>Wall Street.<br>Main Street.<br><span class="gradient-text">One Street.</span></h1>
         <p class="hero-sub">
-          Kairos is a one-person studio. I find a specific problem, build the AI-powered tool that solves it, and ship it fast. No layers, no handoffs, no committee. The person who listens to you is the person who builds it.
+          One Street is the new mom and pop: one owner, powered by AI, with the reach of a company and the heart of a corner shop. Kairos is a one-person studio that builds the tools to run it.
         </p>
         <div class="hero-actions">
           <a href="#contact" class="btn-primary">
@@ -1047,6 +1062,32 @@
       </div>
     </div>
   </div>
+
+  <!-- One Street -->
+  <section id="one-street" class="os-section">
+    <div class="container">
+      <div class="section-label"><span class="line"></span> The Idea</div>
+      <h2 class="section-title">One Street, <span class="os-pos">noun.</span></h2>
+      <p class="os-def">The economy of one-person businesses powered by AI. The new mom and pop: owner-run, close to its customers, and able to do the work of a whole company.</p>
+      <div class="os-grid">
+        <div class="os-card">
+          <div class="os-kicker">Wall Street</div>
+          <h3>Capital and headcount.</h3>
+          <p>Scale came from money and people. Big reach, but you were a ticket number.</p>
+        </div>
+        <div class="os-card">
+          <div class="os-kicker">Main Street</div>
+          <h3>Heart and handshakes.</h3>
+          <p>The corner shop knew your name. Real care, but only as far as one person could carry it.</p>
+        </div>
+        <div class="os-card os-card-hi">
+          <div class="os-kicker">One Street</div>
+          <h3>Both, at last.</h3>
+          <p>One owner with AI doing the work of a team. The reach of Wall Street, the soul of Main Street.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Services -->
   <section id="services">
@@ -1117,7 +1158,7 @@
         <div class="value-item">
           <div class="value-number">01</div>
           <div class="value-content">
-            <h4>The team of one is the new startup.</h4>
+            <h4>One Street is the new Main Street.</h4>
             <p>The advantage used to belong to whoever could hire the most people. Now it belongs to whoever asks the best question and ships first.</p>
           </div>
         </div>
@@ -1171,7 +1212,7 @@
         <div class="about-text">
           <div class="section-label"><span class="line"></span> The Founder</div>
           <h2 class="section-title">One founder.<br>A lot of leverage.</h2>
-          <div class="section-sub">I'm John Glenn, and Kairos is my studio. Kairos is the ancient Greek word for the right moment. For the solo founder, this is it.</div>
+          <div class="section-sub">I'm John Glenn, and Kairos is my studio: a One Street business, built to help other one-person shops thrive. Kairos is the ancient Greek word for the right moment. For One Street, this is it.</div>
           <p>For the first time, a single person with AI can design, build, launch and run software that once needed a funded team. That isn't a limitation of this studio. It's the whole point.</p>
           <p>When you work with Kairos, you talk to the person who builds your thing. No account managers, no handoffs, no lost context. Just one founder who cares how it turns out. That's me.</p>
           <div class="stats-grid">
@@ -1220,7 +1261,7 @@
             <img src="kai-logo.svg?v=5" alt="Kairos KAI logo" class="logo-icon">
             <span class="logo-text">Kairos</span>
           </a>
-          <p>A one-person digital solution studio. One founder, powered by AI, building focused tools that solve real problems.</p>
+          <p>A one-person AI studio for One Street, the new mom and pop. One owner, powered by AI, building tools that solve real problems.</p>
         </div>
         <div class="footer-col">
           <h5>Studio</h5>
