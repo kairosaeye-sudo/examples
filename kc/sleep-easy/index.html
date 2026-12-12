@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sleep Easy Chimney Service · Your homepage, before and after · Kairos</title>
+<meta name="description" content="A homepage mock-up and website scorecard prepared for Sleep Easy Chimney Service by Kairos.">
+<meta property="og:title" content="Sleep Easy Chimney Service: your homepage, before and after">
+<meta property="og:description" content="Website score 84/100, three fixes worth 13 points, and a mock-up of the homepage with them built in.">
+<meta property="og:image" content="https://kairosaim.com/kc/sleep-easy/og.jpg">
+<meta property="og:url" content="https://kairosaim.com/kc/sleep-easy/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/kairos-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Michroma&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8f4;--card:#fff;--border:#e9e3d8;--text:#1c1917;--muted:#6f6860;--accent:#8f6a08;--gold:#f5c842;--ink:#0c1420;--ok:#2f8f5b;--warn:#c2410c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--border);background:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:30px}
+.brand span{font-family:Michroma,sans-serif;font-size:15px;letter-spacing:.12em}
+.prep{font-size:13px;color:var(--muted);text-align:right}
+.hero{padding:48px 0 22px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.025em;margin:0 0 14px;font-weight:800}
+.lead{font-size:18px;color:var(--muted);max-width:720px;margin:0}
+/* slider */
+.ba{position:relative;margin:28px 0 10px;border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:0 30px 60px -30px rgba(12,20,32,.35);aspect-ratio:1200/720;background:#111;user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.ba .after{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.ba .knob{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.3);display:grid;place-items:center;font-weight:700;color:var(--ink);font-size:18px}
+.ba .tag{position:absolute;bottom:14px;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.ba .t1{left:14px;background:rgba(12,20,32,.82);color:#fff}
+.ba .t2{right:14px;background:var(--gold);color:var(--ink)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cap{font-size:13px;color:var(--muted);margin:0}
+/* score */
+section{padding:34px 0}
+h2{font-size:26px;letter-spacing:-.015em;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:300px 1fr;gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}
+.big{font-size:64px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.big small{font-size:22px;color:var(--muted);font-weight:600;letter-spacing:0}
+.grade{display:inline-block;margin-top:10px;background:var(--ink);color:#fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:14px}
+.rank{margin:12px 0 0;color:var(--muted);font-size:15px}
+.cat{display:grid;grid-template-columns:170px 1fr 56px;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--border);font-size:15px}
+.cat:last-child{border-bottom:0}
+.track{height:9px;border-radius:9px;background:#efe9de;overflow:hidden}
+.fill{height:100%;border-radius:9px;background:linear-gradient(90deg,#f5c842,#ca930b)}
+.fill.full{background:var(--ok)}
+.pts{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.fixes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fix .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--gold);font-weight:700;font-size:14px}
+.fix h3{font-size:17px;margin:12px 0 6px}
+.fix p{margin:0;color:var(--muted);font-size:15px}
+.fix .gain{margin-top:12px;font-size:13px;font-weight:700;color:var(--accent)}
+.total{margin-top:16px;padding:16px 20px;border-radius:14px;background:var(--ink);color:#fff;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.total b{color:var(--gold);font-size:22px}
+.good{display:flex;flex-wrap:wrap;gap:10px}
+.good span{background:#fff;border:1px solid var(--border);border-radius:999px;padding:7px 14px;font-size:14px}
+.good span::before{content:"✓ ";color:var(--ok);font-weight:700}
+.cta{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.cta img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.cta p{margin:0 0 14px;color:var(--muted)}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px}
+.btn.p{background:linear-gradient(135deg,#f5c842,#ca930b);color:var(--ink)}
+.btn.s{border:1px solid var(--border);background:#fff}
+footer{padding:30px 0 50px;color:var(--muted);font-size:13px}
+@media(max-width:780px){.grid,.fixes{grid-template-columns:1fr}.cat{grid-template-columns:120px 1fr 48px}.prep{display:none}.cta{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><img src="/kai-logo.svg?v=6" alt=""><span>KAIROS</span></a>
+<div class="prep">Prepared for Glen Simmons · Sleep Easy Chimney Service<br>December 12, 2026</div>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<p class="eyebrow">For Sleep Easy Chimney Service</p>
+<h1>Your homepage, before and after.</h1>
+<p class="lead">Your reviews already do the selling: 4.9 stars from 626 Google reviews. This mock-up keeps your logo, your colors and your call-or-text number, and adds the three things your homepage is missing.</p>
+
+<div class="ba" id="ba">
+<img src="before.jpg" alt="Sleep Easy Chimney Service homepage today" width="1200" height="720">
+<img class="after" src="after.jpg" alt="Kairos homepage concept for Sleep Easy Chimney Service" width="1200" height="720">
+<div class="bar"><div class="knob">⇆</div></div>
+<span class="tag t1">Today</span><span class="tag t2">Concept</span>
+<input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+</div>
+<p class="cap">Drag the handle to compare. This is a mock-up only; nothing on your live site has been changed.</p>
+</div>
+
+<section>
+<h2>Your website score</h2>
+<div class="grid">
+<div class="card">
+<div class="big">84<small>/100</small></div>
+<span class="grade">Grade B</span>
+<p class="rank">Tied for #13 of 24 Kansas City home-service websites we scored in December 2026.</p>
+</div>
+<div class="card">
+<div class="cat"><span>Gets the call</span><div class="track"><div class="fill full" style="width:100%"></div></div><span class="pts">30/30</span></div>
+<div class="cat"><span>Earns trust</span><div class="track"><div class="fill" style="width:64%"></div></div><span class="pts">16/25</span></div>
+<div class="cat"><span>Gets found on Google</span><div class="track"><div class="fill full" style="width:100%"></div></div><span class="pts">25/25</span></div>
+<div class="cat"><span>Phone-ready and fast</span><div class="track"><div class="fill" style="width:80%"></div></div><span class="pts">8/10</span></div>
+<div class="cat"><span>Ready for AI search</span><div class="track"><div class="fill" style="width:50%"></div></div><span class="pts">5/10</span></div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<h2>Already working</h2>
+<div class="good"><span>4.9 stars from 626 Google reviews</span><span>Call-or-text number up top</span><span>Appointment request form</span><span>CSIA-certified</span><span>Veteran-owned</span><span>Clear service-area towns</span></div>
+</section>
+
+<section>
+<h2>Three fixes worth 13 points</h2>
+<div class="fixes">
+<div class="card fix"><span class="n">1</span><h3>Say you’re fully insured</h3><p>Put it right next to your CSIA certification, so homeowners see both before they call.</p><div class="gain">+5 points</div></div>
+<div class="card fix"><span class="n">2</span><h3>Lead with your 30+ years</h3><p>Right now the only number on your homepage is your roofing partner’s 40 years. Put your own years in Kansas City up top.</p><div class="gain">+4 points</div></div>
+<div class="card fix"><span class="n">3</span><h3>Add a short FAQ</h3><p>How often to sweep, what an inspection covers, why a chimney leaks. Google and AI assistants can then quote you directly.</p><div class="gain">+4 points</div></div>
+</div>
+<div class="total">With all three: <b>84 → 97</b> <span>enough to move from #13 to #3 in Kansas City.</span></div>
+</section>
+
+<section>
+<div class="card cta">
+<img src="/john-glenn.jpg" alt="John Glenn">
+<div>
+<h2 style="margin-bottom:6px">Want the full scorecard?</h2>
+<p>It covers all 24 checks behind your score and what each fix involves. It costs you nothing. Just reply and I’ll send it over.<br>John Glenn, Kairos, Kansas City</p>
+<div class="btns">
+<a class="btn p" href="mailto:kairosaeye@gmail.com?subject=Sleep%20Easy%20scorecard&amp;body=Hi%20John%2C%20please%20send%20the%20full%20scorecard%20for%20Sleep%20Easy%20Chimney%20Service.">Email me the scorecard</a>
+<a class="btn s" href="/">About Kairos</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Kairos · kairosaim.com · Scores are from public checks of chimsafe.com in December 2026. Concept imagery includes a fireplace photo from Unsplash.</div></footer>
+
+<script>
+(function(){var b=document.getElementById('ba'),r=b.querySelector('input');function s(){b.style.setProperty('--x',r.value+'%')}r.addEventListener('input',s);s()})();
+</script>
+</body>
+</html>
