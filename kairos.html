@@ -992,6 +992,9 @@
       .footer-bottom { flex-direction: column; gap: 14px; text-align: center; }
     }
   </style>
+  <!-- Calendly pop-up booking -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 </head>
 <body>
 
@@ -1240,7 +1243,7 @@
         <h2>Bring me the problem.<br>I'll bring the intelligence.</h2>
         <p>You'll talk directly to the founder. No sales team, no discovery deck. Tell me what's in your way, and within 24 hours I'll come back with how I'd take it apart.</p>
         <div class="cta-actions">
-          <a href="https://calendly.com/your-calendly-link" class="btn-primary" target="_blank">
+          <a href="https://calendly.com/kairosaim/30min" class="btn-primary js-book" target="_blank" rel="noopener">
             Book a Conversation
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
@@ -1275,7 +1278,7 @@
         <div class="footer-col">
           <h5>Connect</h5>
           <a href="mailto:kairosaeye@gmail.com">kairosaeye@gmail.com</a>
-          <a href="https://calendly.com/your-calendly-link" target="_blank">Book a Conversation</a>
+          <a href="https://calendly.com/kairosaim/30min" class="js-book" target="_blank" rel="noopener">Book a Conversation</a>
           <a href="https://x.com/kairosaeye" target="_blank" rel="noopener">X @kairosaeye</a>
         </div>
       </div>
@@ -1330,6 +1333,17 @@
       el.style.transform = 'translateY(20px)';
       el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
       observer.observe(el);
+    });
+  </script>
+  <script>
+    // Book a Conversation: open Calendly over the page. If Calendly's script
+    // hasn't loaded, the link still opens the booking page in a new tab.
+    document.querySelectorAll('.js-book').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        if (!window.Calendly) return;
+        e.preventDefault();
+        Calendly.initPopupWidget({ url: link.href + '?hide_gdpr_banner=1' });
+      });
     });
   </script>
 </body>
